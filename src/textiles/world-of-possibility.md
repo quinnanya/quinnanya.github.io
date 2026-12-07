@@ -22,4 +22,4 @@ This piece lives on the wall in my living room.
 
 I had to cut the letters in multiple batches, resulting in a sassy offcut that lives above my yarn stash.
 
-[![Laser-cutter offcut that reads 'one of us is a world of possibility'](/assets/images/world-possibility-offuct.jpg)](/assets/images/world-possibility-offcut.jpg)
+[![Laser-cutter offcut that reads 'one of us is a world of possibility'](/assets/images/world-possibility-offcut.jpg)](/assets/images/world-possibility-offcut.jpg)

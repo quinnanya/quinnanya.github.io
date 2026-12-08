@@ -11,6 +11,8 @@ header:
   overlay_filter: 0.5
 ---
 
+*ORCID: 0000-0001-5802-6623*
+
 ## Education
 
 - University of Illinois at Urbana-Champaign, MS in Library and Information Science, August 2009
